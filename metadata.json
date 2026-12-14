@@ -1,0 +1,6 @@
+{
+  "name": "ClearTrace",
+  "description": "Privacy-first on-device phone usage extractor, screen time analytics dashboard, and comprehensive PDF insight exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

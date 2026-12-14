@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ClearTrace</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_telemetry">Telemetry</string>
+    <string name="nav_export">PDF &amp; Archive</string>
+    <string name="permission_title">Unlock Your Device Telemetry</string>
+    <string name="permission_subtitle">ClearTrace reads Android system usage logs directly on your device—no accounts, no cloud uploads, and zero trackers.</string>
+    <string name="permission_cta">Grant Usage Access</string>
+    <string name="permission_recheck">Check Access Again</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_generate_pdf">Generate Full PDF</string>
+    <string name="action_save_pdf">Save PDF</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_save_snapshot">Archive Snapshot</string>
+</resources>
